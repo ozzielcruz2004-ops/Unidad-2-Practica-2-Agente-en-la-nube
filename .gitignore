@@ -1,0 +1,16 @@
+# Credenciales y tokens locales (NO subir al repositorio)
+.env
+client_secrets.json
+authorized_user.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Sistema
+.DS_Store
+Thumbs.db
